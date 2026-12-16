@@ -18,6 +18,7 @@ network:
     - defaults
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: 
   web-fetch: 
@@ -32,14 +33,15 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md` before
-making changes. Use `web-fetch` to read both
-https://github.blog/latest/ and https://github.blog/changelog/. Select only
-noteworthy, current items that give developers practical GitHub guidance.
+making changes. Use `web-fetch` to read
+https://github.blog/latest/, https://github.blog/changelog/, and
+https://awesome-copilot.github.com/workflows/. Select only noteworthy, current
+items that give developers practical GitHub guidance.
 
 Update only `site/content/github-info.md`. Keep the page concise and aligned
-with Mona's editorial notes. Cite the GitHub Blog or Changelog source for every
-new claim, preserve relevant existing content, and do not invent or extrapolate
-details beyond the sources.
+with Mona's editorial notes. Cite the relevant source for every new claim,
+preserve relevant existing content, and do not invent or extrapolate details
+beyond the sources.
 
 If the sources contain no worthwhile updates, or the page already reflects
 them, call `noop` with a brief reason. Otherwise, use the configured
